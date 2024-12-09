@@ -1,13 +1,13 @@
 OBDeleven vehicle history log
 
-Date: 2024-06-23 13:24
+Date: 2024-12-08 18:52
 
     VIN: WVWPF7AJ2CW211134
     Car: Volkswagen Golf R
     Year: 2012
     Body type: 5-dr hatchback
     Engine: CRZA
-    Mileage: 192530 KM
+    Mileage: 197030 KM
 
 ---------------------------------------------------------------
 Backup
@@ -38,8 +38,8 @@ Backup
         Channel 019: Secured
         Channel 050: Secured
         Channel 091: 4
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -73,8 +73,8 @@ Backup
         Channel 091: 0
         Channel 096: 0
         Channel 097: 0
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -737,8 +737,8 @@ Backup
         Identification of connected components:
             Identified Slave System:
                 0
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -979,8 +979,8 @@ Backup
                 X010
             ---:
                 1112
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -992,7 +992,7 @@ Backup
     Hardware version: 110
     Backup name: Central Electrics
     Long coding: 
-        6F180A3A88272AC4108800C170000CC44F052186774D8DB0E48420248040
+        6F180A3A88272AC4108800C170000CC44F652186774D8DB0E48420248040
     Subsystems:
         Subsystem: Wischer 29111
         Long coding: 009795
@@ -1007,6 +1007,8 @@ Backup
         Channel 018: 0
         Channel 019: 0
         Channel 022: 0
+        Channel 023: 10
+        Channel 024: 10
         Channel 025: 24
         Channel 026: 4
         Channel 027: 200
@@ -1014,8 +1016,8 @@ Backup
         Channel 031: 4
         Channel 032: 0
         Channel 035: 60
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -1475,8 +1477,8 @@ Backup
                 Data record not changed
             Parameterizability:
                 Parameterizable
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2037,8 +2039,8 @@ Backup
                 Multifunction steering wheel control module
             Subsystem number:
                 31
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2082,7 +2084,7 @@ Backup
                 not active
         Distance:
             Distance:
-                192530 km
+                197030 km
         WIV: Coding of Service Interval Extension (SIE):
             Status ESI or SID:
                 ESI or SID on
@@ -2112,10 +2114,10 @@ Backup
                 Version 2
         Hour:
             ---:
-                12 h
+                18 h
         Minute:
             ---:
-                51 min
+                7 min
         Display correction of fuel gauge:
             Anzeigekorrektur Kraftstoffvorratsanzeige:
                 0.0
@@ -2124,10 +2126,10 @@ Backup
                 kein Offset
         SIE: distance driven from inspection:
             ---:
-                3300 km
+                900 km
         SIE: time from inspection:
             ---:
-                74 d
+                42 d
         SIE: oil quality:
             ---:
                 Poor oil quality
@@ -2136,7 +2138,7 @@ Backup
                 0 km
         SIE: thermal load:
             m-Aequivalent0..819100 in 100km:
-                46100 km
+                13800 km
         Additional coding:
             Speed source:
                 via CAN
@@ -2547,8 +2549,8 @@ Backup
                 Data record not changed
             Parameterizability:
                 Parameterizable
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2581,8 +2583,8 @@ Backup
         Channel 040: 0000
         Channel 041: 0000
         Channel 048: 0000
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2594,8 +2596,8 @@ Backup
     Backup name: All Wheel Drive
     Coding: 
         0000005
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2793,8 +2795,8 @@ Backup
                 programmable
             Program consistency:
                 Program present
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -2816,7 +2818,7 @@ Backup
                 0
         Immobilizer - Challenge:
             ---:
-                389BA394
+                0EDD95DE
         State of Immobilizer:
             ---:
                 040001A900000000
@@ -3105,8 +3107,8 @@ Backup
                 programmable
             Program consistency:
                 Program present
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3123,8 +3125,8 @@ Backup
     Adaptations:
         Channel 016: 1
         Channel 017: 1
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3136,8 +3138,8 @@ Backup
     Backup name: Driver Door
     Coding: 
         0001204
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3156,8 +3158,8 @@ Backup
         Channel 007: 0
         Channel 008: 0
         Channel 009: 0
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3403,8 +3405,8 @@ Backup
                 Data record not changed
             Parameterizability:
                 Parameterizable
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3416,8 +3418,8 @@ Backup
     Backup name: Passenger Door
     Coding: 
         0001460
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3472,8 +3474,8 @@ Backup
         Channel 077: Secured
         Channel 096: Secured
         Channel 099: Secured
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3484,8 +3486,8 @@ Backup
     Hardware number: 3TD035156
     Hardware version: 006
     Backup name: Radio
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3497,8 +3499,8 @@ Backup
     Backup name: Rear Left Door
     Coding: 
         0001168
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 
 ---------------------------------------------------------------
 Backup
@@ -3510,6 +3512,6 @@ Backup
     Backup name: Rear Right Door
     Coding: 
         0001168
-    Mileage: 192530 km
-    Date: 2024-06-23 13:24
+    Mileage: 197030 km
+    Date: 2024-12-08 18:51
 

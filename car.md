@@ -1,13 +1,14 @@
 OBDeleven data log
 
-Date: 2026-03-13 16:17
+Date: 2026-03-22 14:14
 
     VIN: WVWPF7AJ2CW211134
     Car: Volkswagen Golf R
     Year: 2012
     Body type: 5-dr hatchback
     Engine: CRZA
-    Mileage: 214320 KM
+    Mileage: 214870 KM
+             133515 MI
 
 ---------------------------------------------------------------
 01 Engine
@@ -19,25 +20,7 @@ Date: 2026-03-13 16:17
     Long coding: 0403010A180F0160
 
     Trouble codes:
-        P0300 - Random Misfire Detected No Sub Type Information Implausible signal
-            Intermittent
-                Priority:  2
-                Frequency counter:  2
-                Driving cycle: 255
-                Mileage: 213517 km
-        P0301 - Cylinder 1 Misfire Detected No Sub Type Information Implausible signal
-            Intermittent
-                Priority:  2
-                Frequency counter:  1
-                Driving cycle: 255
-                Mileage: 213517 km
-        P0302 - Cylinder 2 Misfire Detected No Sub Type Information Implausible signal
-            Intermittent
-                Priority:  2
-                Frequency counter:  1
-                Driving cycle: 255
-                Mileage: 214106 km
-
+        No trouble codes found
 
 ---------------------------------------------------------------
 03 Brakes
@@ -100,8 +83,27 @@ Date: 2026-03-13 16:17
     Hardware version: 110
     Long coding: 6F180A3A88272AC4108800C170000CC44F652186774D8DB0E48420248040
 
+    Subsystems:
+        System description: Wischer 29111
+        Software number: 5K1955119 
+        Software version: 0512
+        Hardware version: 26
+        Long coding: 009795
+
     Trouble codes:
-        No trouble codes found
+        01800 - Light switch Implausible signal
+            Intermittent
+                Priority:  3
+                Frequency counter: 254
+                Driving cycle: 155
+                Mileage: 208445 km
+        01518 - Left back-up light bulb Open circuit/short circuit to B+
+            Intermittent
+                Priority:  2
+                Frequency counter:  3
+                Driving cycle: 155
+                Mileage: 214328 km
+
 
 ---------------------------------------------------------------
 15 Airbag
@@ -213,24 +215,18 @@ Date: 2026-03-13 16:17
     Long coding: 350002
 
     Trouble codes:
-        01336 - Comfort CAN bus Faulty
-            Intermittent
-                Priority:  1
-                Frequency counter:  1
-                Driving cycle: 255
-                Mileage: 213325 km
         01300 - Navigation System with CD Drive Control Module No signal/communication
             static
                 Priority:  2
                 Frequency counter:  1
-                Driving cycle: 75
-                Mileage: 208445 km
+                Driving cycle: 97
+                Mileage: 214386 km
         03272 - External audio source connection No signal/communication
             Intermittent
                 Priority:  2
-                Frequency counter: 254
-                Driving cycle: 136
-                Mileage: 208445 km
+                Frequency counter: 24
+                Driving cycle: 155
+                Mileage: 214422 km
 
 
 ---------------------------------------------------------------
@@ -287,22 +283,6 @@ Date: 2026-03-13 16:17
     Hardware version: H13
     Serial number: 7661428618
     Long coding: 020000
-
-    Trouble codes:
-        No trouble codes found
-
----------------------------------------------------------------
-37 Navigation
-
-    System description: RNS315-NAR
-    Software number: 1K0035274B
-    Software version: 0265
-    Hardware number: 1K0035274B
-    Hardware version: H33
-    Serial number: VWZAZ2L8483120
-    ODX name: EV_RNS315NARV2UDS
-    ODX version: A01004
-    Long coding: 04050001010005000000100A
 
     Trouble codes:
         No trouble codes found
@@ -419,3 +399,5 @@ Date: 2026-03-13 16:17
 
     Trouble codes:
         No trouble codes found
+
+ 

@@ -1,14 +1,14 @@
 OBDeleven data log
 
-Date: 2026-03-22 14:14
+Date: 2026-04-06 16:12
 
     VIN: WVWPF7AJ2CW211134
     Car: Volkswagen Golf R
     Year: 2012
     Body type: 5-dr hatchback
     Engine: CRZA
-    Mileage: 214870 KM
-             133515 MI
+    Mileage: 215930 KM
+             134172 MI
 
 ---------------------------------------------------------------
 01 Engine
@@ -94,15 +94,15 @@ Date: 2026-03-22 14:14
         01800 - Light switch Implausible signal
             Intermittent
                 Priority:  3
-                Frequency counter: 254
-                Driving cycle: 155
-                Mileage: 208445 km
+                Frequency counter: 77
+                Driving cycle: 188
+                Mileage: 214881 km
         01518 - Left back-up light bulb Open circuit/short circuit to B+
             Intermittent
                 Priority:  2
-                Frequency counter:  3
-                Driving cycle: 155
-                Mileage: 214328 km
+                Frequency counter:  2
+                Driving cycle: 181
+                Mileage: 215512 km
 
 
 ---------------------------------------------------------------
@@ -215,18 +215,12 @@ Date: 2026-03-22 14:14
     Long coding: 350002
 
     Trouble codes:
-        01300 - Navigation System with CD Drive Control Module No signal/communication
-            static
-                Priority:  2
-                Frequency counter:  1
-                Driving cycle: 97
-                Mileage: 214386 km
         03272 - External audio source connection No signal/communication
             Intermittent
                 Priority:  2
-                Frequency counter: 24
-                Driving cycle: 155
-                Mileage: 214422 km
+                Frequency counter: 43
+                Driving cycle: 188
+                Mileage: 214879 km
 
 
 ---------------------------------------------------------------
@@ -401,3 +395,4 @@ Date: 2026-03-22 14:14
         No trouble codes found
 
  
+

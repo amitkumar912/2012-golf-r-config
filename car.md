@@ -1,14 +1,14 @@
 OBDeleven data log
 
-Date: 2026-08-17 18:14
+Date: 2026-12-07 18:07
 
     VIN: WVWPF7AJ2CW211134
     Car: Volkswagen Golf R
     Year: 2012
     Body type: 5-dr hatchback
     Engine: CRZA
-    Mileage: 220340 KM
-             136915 MI
+    Mileage: 224140 KM
+             139273 MI
 
 ---------------------------------------------------------------
 01 Engine
@@ -95,14 +95,8 @@ Date: 2026-08-17 18:14
             Intermittent
                 Priority:  3
                 Frequency counter: 254
-                Driving cycle: 141
-                Mileage: 215952 km
-        01518 - Left back-up light bulb Open circuit/short circuit to B+
-            Intermittent
-                Priority:  2
-                Frequency counter:  2
-                Driving cycle: 109
-                Mileage: 219694 km
+                Driving cycle: 35
+                Mileage: 220348 km
 
 
 ---------------------------------------------------------------
@@ -218,9 +212,9 @@ Date: 2026-08-17 18:14
         03272 - External audio source connection No signal/communication
             Intermittent
                 Priority:  2
-                Frequency counter: 254
-                Driving cycle: 141
-                Mileage: 215933 km
+                Frequency counter: 222
+                Driving cycle: 34
+                Mileage: 220348 km
 
 
 ---------------------------------------------------------------
